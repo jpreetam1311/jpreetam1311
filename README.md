@@ -96,6 +96,6 @@ Across all projects, I follow a consistent design philosophy:
 ## 🧑‍💻 Author
 
 **Preetam Jena**  
-Product-focused AI practitioner with experience across analytics, automation, and AI-driven platforms.
+Product Manager focused on AI, automation, and decision-support systems.
 
 > Each repository contains a detailed README describing system architecture, scope, and trade-offs.
