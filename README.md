@@ -4,7 +4,7 @@
 
 I design and prototype **AI systems that reduce complexity in unstructured data and support better product and operational decisions**.
 
-My work focuses on building **reusable AI capabilities**—such as retrieval, signal extraction, multimodal understanding, and data-efficient preprocessing—that can be integrated into real-world software products across industries.
+My work focuses on building **reusable AI capabilities** such as retrieval, signal extraction, multimodal understanding, and data-efficient preprocessing, that can be integrated into real-world software products across industries.
 
 Rather than optimizing for standalone models, I emphasize:
 - End-to-end system design
